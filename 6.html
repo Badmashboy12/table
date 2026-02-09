@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Forms Example</title>
+</head>
+<body>
+    <h2>Course Registration Form</h2>
+    <form>
+        Name: <input type="text" name="name" required><br><br>
+        Email: <input type="email" name="email" required><br><br>
+        Contact No: <input type="tel" name="contact"><br><br>
+        Age: <input type="number" name="age"><br><br>
+        Gender:
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female<br><br>
+        Course:
+        <select name="course">
+            <option value="web">Web Development</option>
+            <option value="app">App Development</option>
+            <option value="ai">AI & ML</option>
+        </select><br><br>
+        Address: <textarea name="address"></textarea><br><br>
+        Agree Terms: <input type="checkbox" name="terms"><br><br>
+        <input type="submit" value="Register">
+    </form>
+
+    <h2>Login Form</h2>
+    <form>
+        Username: <input type="text" name="username"><br><br>
+        Password: <input type="password" name="password"><br><br>
+        <input type="submit" value="Login">
+    </form>
+</body>
+</html>

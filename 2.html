@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IPL Teams</title>
+    <style>
+        img {
+            width: 100px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>IPL Teams</h2>
+    <a href="#" onclick="showPlayers('mi')">Mumbai Indians</a> |
+    <a href="#" onclick="showPlayers('csk')">Chennai Super Kings</a> |
+    <a href="#" onclick="showPlayers('rcb')">RCB</a> |
+    <a href="#" onclick="showPlayers('dc')">Delhi Capitals</a>
+
+    <div id="players" style="margin-top:20px;"></div>
+
+    <script>
+        const teams = {
+            mi: ['https://via.placeholder.com/100/0000FF','https://via.placeholder.com/100/1111FF','https://via.placeholder.com/100/2222FF','https://via.placeholder.com/100/3333FF','https://via.placeholder.com/100/4444FF'],
+            csk: ['https://via.placeholder.com/100/FFFF00','https://via.placeholder.com/100/EEEE00','https://via.placeholder.com/100/DDDD00','https://via.placeholder.com/100/CCCC00','https://via.placeholder.com/100/BBBB00'],
+            rcb: ['https://via.placeholder.com/100/FF0000','https://via.placeholder.com/100/EE1111','https://via.placeholder.com/100/DD2222','https://via.placeholder.com/100/CC3333','https://via.placeholder.com/100/BB4444'],
+            dc: ['https://via.placeholder.com/100/00FF00','https://via.placeholder.com/100/11EE11','https://via.placeholder.com/100/22DD22','https://via.placeholder.com/100/33CC33','https://via.placeholder.com/100/44BB44']
+        };
+
+        function showPlayers(team) {
+            const container = document.getElementById('players');
+            container.innerHTML = '';
+            teams[team].forEach(imgUrl => {
+                const img = document.createElement('img');
+                img.src = imgUrl;
+                container.appendChild(img);
+            });
+        }
+    </script>
+</body>
+</html>
