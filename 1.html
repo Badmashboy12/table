@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clickable Image Info</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+        }
+        #infoTable {
+            display: none;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Click on the Image to See Details</h2>
+    <a href="#" onclick="showInfo()">
+        <img src="https://via.placeholder.com/150" alt="Sample Image">
+    </a>
+
+    <table id="infoTable">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Occupation</th>
+        </tr>
+        <tr>
+            <td>John Doe</td>
+            <td>30</td>
+            <td>Developer</td>
+        </tr>
+    </table>
+
+    <script>
+        function showInfo() {
+            document.getElementById('infoTable').style.display = 'table';
+        }
+    </script>
+</body>
+</html>
